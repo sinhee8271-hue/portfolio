@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>박신희 포트폴리오</title>
+  <meta name="description" content="박신희의 포트폴리오. 작업이나 연도를 고르면 작업이 펼쳐집니다.">
+  <meta name="theme-color" content="#e6e7ea">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 1h3v14H1zM6 1h1v14H6zM9 1h4v14H9zM14 1h1v14h-1z'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-CkNzPV53.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-k30nkop8.css">
+</head>
+<body>
+  <header>
+    <div class="who">시키지 않아도 필요한 일을 먼저 찾아서 하는 <h1><a href="#">박신희</a></h1>입니다.</div>
+    <button id="about" type="button">소개</button>
+  </header>
+
+  <main id="shelf" aria-label="작업 목록">
+    <div id="home">
+      <div id="code"><canvas aria-hidden="true"></canvas></div>
+      <a id="name" tabindex="-1" aria-hidden="true"></a>
+      <nav id="years" aria-label="연도"><a href="#2026">2026</a><a href="#2025">2025</a><a href="#2024">2024</a><a href="#2023">2023</a></nav>
+      <div id="works" role="navigation" aria-label="작업"></div>
+    </div>
+  </main>
+
+  <section id="view" role="dialog" aria-modal="true" aria-labelledby="v-name" hidden>
+    <div class="bar">
+      <h2 id="v-name"></h2>
+      <p id="v-meta"></p>
+      <a id="v-link" target="_blank" rel="noopener" hidden>홈페이지 열기</a>
+      <button id="close" type="button">닫기</button>
+    </div>
+    <div id="stage"><div id="chain"></div></div>
+    <div class="foot">
+      <p id="v-page" aria-live="polite"></p>
+      <div id="scrub" role="slider" tabindex="0" aria-label="장 고르기" aria-valuemin="1"></div>
+      <button id="prev" type="button">이전</button>
+      <button id="next" type="button">다음</button>
+    </div>
+  </section>
+
+  <dialog id="zoom" aria-label="크게 보기">
+    <div id="pan"><img id="big" alt=""></div>
+    <canvas id="cloth" hidden></canvas>
+    <div class="tools"><button id="flat" type="button" hidden></button><button id="z-close" type="button">닫기</button></div>
+  </dialog>
+
+  <dialog id="info" aria-labelledby="i-name">
+    <button id="i-close" type="button">닫기</button>
+    <h2 id="i-name">박신희</h2>
+    <dl>
+      <dt>학력</dt><dd>영남대학교 의류패션학, 회계세무학 부전공<small>2022.03 ~ 2027.02 졸업 예정</small></dd>
+      <dt>경험</dt><dd>
+        행복나눔재단 SK LOOKIE 수료<small>2024.03 ~ 2025.03, 디자인과 경영 기획</small>
+        전공 강의지원 장학생 FSM<small>2025.03 ~ 2025.12, 패션머천다이징 및 실습, 패션리테일실무</small>
+        다문화·탈북학생 멘토링 대학생 멘토<small>2025.04 ~ 2025.11, 한국장학재단</small>
+        재무빅데이터 전문인력 양성과정 수료<small>2025.05 ~ 2025.10, 한국산업인재육성학원</small>
+        교생실습 4주<small>2026.05, 중학교 2학년 기술·가정</small>
+      </dd>
+      <dt>수상</dt><dd>
+        제36회 대한민국 텍스타일 디자인 대전 특선<small>2025.10</small>
+        공공데이터 활용 YU 창업경진대회 은상<small>2024.10</small>
+        Y-Star 대학생 창업경진대회 우수상<small>2024.06</small>
+      </dd>
+      <dt>자격</dt><dd>컴퓨터활용능력 2급<small>2025.06</small>중등학교 정교사 2급 의상<small>2027.02 취득 예정</small></dd>
+      <dt>도구</dt><dd>엑셀, 일러스트레이터, 포토샵, CLO, YUKA CAD</dd>
+    </dl>
+  </dialog>
+</body>
+</html>
